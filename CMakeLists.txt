@@ -16,7 +16,8 @@ add_subdirectory(${CMAKE_SOURCE_DIR}/libs/glfw-3.4)
 add_library(glad STATIC ${CMAKE_SOURCE_DIR}/libs/glad/src/glad.c)
 
 # Add executable
-add_executable(m3 main.cpp)
+add_executable(m3 main.cpp
+)
 
 # Find OpenGL
 find_package(OpenGL REQUIRED)
